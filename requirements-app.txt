@@ -1,0 +1,4 @@
+# What ShareSafe needs to RUN (the installer uses this). requirements.txt adds the training tools.
+Pillow>=11.0
+pytesseract>=0.3.13
+PySide6>=6.7

@@ -1,0 +1,402 @@
+{
+ "threshold": 0.35,
+ "C": 0.25,
+ "n_features": 210,
+ "cv_f2_by_C": {
+  "0.25": 0.9956,
+  "0.5": 0.9959,
+  "1.0": 0.9959,
+  "2.0": 0.9956,
+  "4.0": 0.9957
+ },
+ "training": {
+  "text_documents": 19200,
+  "ocr_screenshots": 2571,
+  "candidates": 139700,
+  "private_candidates": 72458
+ },
+ "test": {
+  "rules_only": {
+   "precision": 0.722,
+   "recall": 0.9696,
+   "f1": 0.8277,
+   "tp": 15744,
+   "fp": 6061,
+   "fn": 493
+  },
+  "rules_plus_LR": {
+   "precision": 0.9931,
+   "recall": 0.998,
+   "f1": 0.9955,
+   "tp": 16205,
+   "fp": 113,
+   "fn": 32
+  },
+  "rules_plus_RF": {
+   "precision": 1.0,
+   "recall": 0.9916,
+   "f1": 0.9958,
+   "tp": 16101,
+   "fp": 0,
+   "fn": 136
+  },
+  "per_category_rules": {
+   "PHONE": {
+    "tp": 5030,
+    "fn": 100,
+    "fp": 916,
+    "precision": 0.846,
+    "recall": 0.981
+   },
+   "EMAIL": {
+    "tp": 2117,
+    "fn": 0,
+    "fp": 1212,
+    "precision": 0.636,
+    "recall": 1.0
+   },
+   "CNIC": {
+    "tp": 1584,
+    "fn": 0,
+    "fp": 1212,
+    "precision": 0.567,
+    "recall": 1.0
+   },
+   "IBAN": {
+    "tp": 1945,
+    "fn": 247,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.887
+   },
+   "BANK_ACCOUNT": {
+    "tp": 2172,
+    "fn": 44,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.98
+   },
+   "CARD": {
+    "tp": 840,
+    "fn": 90,
+    "fp": 172,
+    "precision": 0.83,
+    "recall": 0.903
+   },
+   "OTP": {
+    "tp": 2056,
+    "fn": 12,
+    "fp": 2549,
+    "precision": 0.446,
+    "recall": 0.994
+   }
+  },
+  "per_category_LR": {
+   "PHONE": {
+    "tp": 5112,
+    "fn": 18,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.996
+   },
+   "EMAIL": {
+    "tp": 2111,
+    "fn": 6,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.997
+   },
+   "CNIC": {
+    "tp": 1578,
+    "fn": 6,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.996
+   },
+   "IBAN": {
+    "tp": 2192,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "BANK_ACCOUNT": {
+    "tp": 2216,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "CARD": {
+    "tp": 930,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "OTP": {
+    "tp": 2066,
+    "fn": 2,
+    "fp": 113,
+    "precision": 0.948,
+    "recall": 0.999
+   }
+  }
+ },
+ "heldout": {
+  "rules_only": {
+   "precision": 0.7356,
+   "recall": 0.9789,
+   "f1": 0.84,
+   "tp": 14314,
+   "fp": 5145,
+   "fn": 309
+  },
+  "rules_plus_LR": {
+   "precision": 1.0,
+   "recall": 0.9971,
+   "f1": 0.9985,
+   "tp": 14580,
+   "fp": 0,
+   "fn": 43
+  },
+  "rules_plus_RF": {
+   "precision": 1.0,
+   "recall": 0.9987,
+   "f1": 0.9993,
+   "tp": 14604,
+   "fp": 0,
+   "fn": 19
+  },
+  "per_category_rules": {
+   "PHONE": {
+    "tp": 4648,
+    "fn": 58,
+    "fp": 830,
+    "precision": 0.848,
+    "recall": 0.988
+   },
+   "EMAIL": {
+    "tp": 2790,
+    "fn": 0,
+    "fp": 1328,
+    "precision": 0.678,
+    "recall": 1.0
+   },
+   "CNIC": {
+    "tp": 1844,
+    "fn": 0,
+    "fp": 880,
+    "precision": 0.677,
+    "recall": 1.0
+   },
+   "IBAN": {
+    "tp": 1928,
+    "fn": 208,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.903
+   },
+   "BANK_ACCOUNT": {
+    "tp": 1071,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "CARD": {
+    "tp": 330,
+    "fn": 43,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.885
+   },
+   "OTP": {
+    "tp": 1703,
+    "fn": 0,
+    "fp": 2107,
+    "precision": 0.447,
+    "recall": 1.0
+   }
+  },
+  "per_category_LR": {
+   "PHONE": {
+    "tp": 4684,
+    "fn": 22,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.995
+   },
+   "EMAIL": {
+    "tp": 2777,
+    "fn": 13,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.995
+   },
+   "CNIC": {
+    "tp": 1838,
+    "fn": 6,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.997
+   },
+   "IBAN": {
+    "tp": 2136,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "BANK_ACCOUNT": {
+    "tp": 1071,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "CARD": {
+    "tp": 373,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "OTP": {
+    "tp": 1701,
+    "fn": 2,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.999
+   }
+  }
+ },
+ "ocr_val": {
+  "rules_only": {
+   "precision": 0.7271,
+   "recall": 0.9663,
+   "f1": 0.8298,
+   "tp": 1319,
+   "fp": 495,
+   "fn": 46
+  },
+  "rules_plus_LR": {
+   "precision": 0.9855,
+   "recall": 0.9963,
+   "f1": 0.9909,
+   "tp": 1360,
+   "fp": 20,
+   "fn": 5
+  },
+  "rules_plus_RF": {
+   "precision": 0.9956,
+   "recall": 0.9905,
+   "f1": 0.993,
+   "tp": 1352,
+   "fp": 6,
+   "fn": 13
+  },
+  "per_category_rules": {
+   "PHONE": {
+    "tp": 446,
+    "fn": 10,
+    "fp": 79,
+    "precision": 0.85,
+    "recall": 0.978
+   },
+   "EMAIL": {
+    "tp": 184,
+    "fn": 0,
+    "fp": 115,
+    "precision": 0.615,
+    "recall": 1.0
+   },
+   "CNIC": {
+    "tp": 128,
+    "fn": 0,
+    "fp": 97,
+    "precision": 0.569,
+    "recall": 1.0
+   },
+   "IBAN": {
+    "tp": 135,
+    "fn": 28,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.828
+   },
+   "BANK_ACCOUNT": {
+    "tp": 161,
+    "fn": 4,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.976
+   },
+   "CARD": {
+    "tp": 77,
+    "fn": 4,
+    "fp": 18,
+    "precision": 0.811,
+    "recall": 0.951
+   },
+   "OTP": {
+    "tp": 188,
+    "fn": 0,
+    "fp": 186,
+    "precision": 0.503,
+    "recall": 1.0
+   }
+  },
+  "per_category_LR": {
+   "PHONE": {
+    "tp": 454,
+    "fn": 2,
+    "fp": 1,
+    "precision": 0.998,
+    "recall": 0.996
+   },
+   "EMAIL": {
+    "tp": 184,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "CNIC": {
+    "tp": 126,
+    "fn": 2,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.984
+   },
+   "IBAN": {
+    "tp": 163,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "BANK_ACCOUNT": {
+    "tp": 165,
+    "fn": 0,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "CARD": {
+    "tp": 81,
+    "fn": 0,
+    "fp": 1,
+    "precision": 0.988,
+    "recall": 1.0
+   },
+   "OTP": {
+    "tp": 187,
+    "fn": 1,
+    "fp": 18,
+    "precision": 0.912,
+    "recall": 0.995
+   }
+  }
+ }
+}

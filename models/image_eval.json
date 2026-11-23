@@ -1,0 +1,353 @@
+{
+ "seen_style": {
+  "images": 50,
+  "rules": {
+   "precision": 0.601,
+   "recall": 0.891,
+   "tp": 131,
+   "fn": 16,
+   "fp": 87,
+   "per_category": {
+    "PHONE": {
+     "tp": 43,
+     "fn": 6,
+     "fp": 21
+    },
+    "EMAIL": {
+     "tp": 20,
+     "fn": 0,
+     "fp": 19
+    },
+    "CNIC": {
+     "tp": 21,
+     "fn": 0,
+     "fp": 11
+    },
+    "IBAN": {
+     "tp": 9,
+     "fn": 6,
+     "fp": 0
+    },
+    "BANK_ACCOUNT": {
+     "tp": 15,
+     "fn": 3,
+     "fp": 0
+    },
+    "CARD": {
+     "tp": 3,
+     "fn": 0,
+     "fp": 3
+    },
+    "OTP": {
+     "tp": 20,
+     "fn": 1,
+     "fp": 33
+    }
+   }
+  },
+  "ml": {
+   "precision": 0.973,
+   "recall": 0.973,
+   "tp": 143,
+   "fn": 4,
+   "fp": 4,
+   "per_category": {
+    "PHONE": {
+     "tp": 48,
+     "fn": 1,
+     "fp": 0
+    },
+    "EMAIL": {
+     "tp": 20,
+     "fn": 0,
+     "fp": 0
+    },
+    "CNIC": {
+     "tp": 19,
+     "fn": 2,
+     "fp": 0
+    },
+    "IBAN": {
+     "tp": 14,
+     "fn": 1,
+     "fp": 0
+    },
+    "BANK_ACCOUNT": {
+     "tp": 18,
+     "fn": 0,
+     "fp": 0
+    },
+    "CARD": {
+     "tp": 3,
+     "fn": 0,
+     "fp": 0
+    },
+    "OTP": {
+     "tp": 21,
+     "fn": 0,
+     "fp": 4
+    }
+   }
+  }
+ },
+ "heldout_style": {
+  "images": 50,
+  "rules": {
+   "precision": 0.591,
+   "recall": 0.937,
+   "tp": 149,
+   "fn": 10,
+   "fp": 103,
+   "per_category": {
+    "PHONE": {
+     "tp": 49,
+     "fn": 2,
+     "fp": 23
+    },
+    "EMAIL": {
+     "tp": 22,
+     "fn": 0,
+     "fp": 27
+    },
+    "CNIC": {
+     "tp": 18,
+     "fn": 0,
+     "fp": 17
+    },
+    "IBAN": {
+     "tp": 23,
+     "fn": 5,
+     "fp": 0
+    },
+    "BANK_ACCOUNT": {
+     "tp": 5,
+     "fn": 3,
+     "fp": 0
+    },
+    "CARD": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0
+    },
+    "OTP": {
+     "tp": 32,
+     "fn": 0,
+     "fp": 36
+    }
+   }
+  },
+  "ml": {
+   "precision": 1.0,
+   "recall": 0.962,
+   "tp": 153,
+   "fn": 6,
+   "fp": 0,
+   "per_category": {
+    "PHONE": {
+     "tp": 49,
+     "fn": 2,
+     "fp": 0
+    },
+    "EMAIL": {
+     "tp": 22,
+     "fn": 0,
+     "fp": 0
+    },
+    "CNIC": {
+     "tp": 18,
+     "fn": 0,
+     "fp": 0
+    },
+    "IBAN": {
+     "tp": 27,
+     "fn": 1,
+     "fp": 0
+    },
+    "BANK_ACCOUNT": {
+     "tp": 5,
+     "fn": 3,
+     "fp": 0
+    },
+    "CARD": {
+     "tp": 0,
+     "fn": 0,
+     "fp": 0
+    },
+    "OTP": {
+     "tp": 32,
+     "fn": 0,
+     "fp": 0
+    }
+   }
+  }
+ },
+ "all": {
+  "images": 100,
+  "rules": {
+   "precision": 0.596,
+   "recall": 0.915,
+   "tp": 280,
+   "fn": 26,
+   "fp": 190,
+   "per_category": {
+    "PHONE": {
+     "tp": 92,
+     "fn": 8,
+     "fp": 44
+    },
+    "EMAIL": {
+     "tp": 42,
+     "fn": 0,
+     "fp": 46
+    },
+    "CNIC": {
+     "tp": 39,
+     "fn": 0,
+     "fp": 28
+    },
+    "IBAN": {
+     "tp": 32,
+     "fn": 11,
+     "fp": 0
+    },
+    "BANK_ACCOUNT": {
+     "tp": 20,
+     "fn": 6,
+     "fp": 0
+    },
+    "CARD": {
+     "tp": 3,
+     "fn": 0,
+     "fp": 3
+    },
+    "OTP": {
+     "tp": 52,
+     "fn": 1,
+     "fp": 69
+    }
+   }
+  },
+  "ml": {
+   "precision": 0.987,
+   "recall": 0.967,
+   "tp": 296,
+   "fn": 10,
+   "fp": 4,
+   "per_category": {
+    "PHONE": {
+     "tp": 97,
+     "fn": 3,
+     "fp": 0
+    },
+    "EMAIL": {
+     "tp": 42,
+     "fn": 0,
+     "fp": 0
+    },
+    "CNIC": {
+     "tp": 37,
+     "fn": 2,
+     "fp": 0
+    },
+    "IBAN": {
+     "tp": 41,
+     "fn": 2,
+     "fp": 0
+    },
+    "BANK_ACCOUNT": {
+     "tp": 23,
+     "fn": 3,
+     "fp": 0
+    },
+    "CARD": {
+     "tp": 3,
+     "fn": 0,
+     "fp": 0
+    },
+    "OTP": {
+     "tp": 53,
+     "fn": 0,
+     "fp": 4
+    }
+   }
+  }
+ },
+ "redaction": {
+  "values_redacted": 296,
+  "readable_after_reocr": {
+   "solid": 0,
+   "blur": 0,
+   "pixelate": 0
+  },
+  "solid_boxes_single_colour": true,
+  "originals_unchanged": true,
+  "exif_removed_all": true
+ },
+ "scan_seconds": {
+  "mean": 1.06,
+  "median": 1.03,
+  "max": 1.52
+ },
+ "examples": {
+  "ml_misses": [
+   [
+    "img_003.png",
+    "8616425247764725"
+   ],
+   [
+    "img_005.png",
+    "3228088642300487"
+   ],
+   [
+    "img_005.png",
+    "29128084585003"
+   ],
+   [
+    "img_013.png",
+    "0321 417 7588"
+   ],
+   [
+    "img_035.png",
+    "0300 996 4446"
+   ],
+   [
+    "img_039.jpg",
+    "PK91 MUCB 6040 8378 1959 6101"
+   ],
+   [
+    "img_044.png",
+    "0321 906 1922"
+   ],
+   [
+    "img_054.png",
+    "3529313139002"
+   ],
+   [
+    "img_062.png",
+    "PK50 BAHL 8608 0222 3245 6505"
+   ],
+   [
+    "img_074.png",
+    "3576568854706"
+   ]
+  ],
+  "ml_false_positives": [
+   [
+    "img_002.png",
+    "6229"
+   ],
+   [
+    "img_008.png",
+    "5154"
+   ],
+   [
+    "img_020.png",
+    "7077"
+   ],
+   [
+    "img_088.png",
+    "8187"
+   ]
+  ]
+ }
+}

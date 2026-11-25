@@ -1,0 +1,12 @@
+{
+  "name": "sharesafe-extension-vendor",
+  "private": true,
+  "description": "Only used to fetch Tesseract.js files that are bundled into ../vendor (nothing is loaded from the internet at runtime).",
+  "dependencies": {
+    "tesseract.js": "7.0.0",
+    "@tesseract.js-data/eng": "1.0.0"
+  },
+  "scripts": {
+    "vendor": "node copy-vendor.js"
+  }
+}

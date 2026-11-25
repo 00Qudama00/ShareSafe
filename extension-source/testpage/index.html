@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShareSafe Test Page</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, sans-serif; max-width: 880px; margin: 24px auto; padding: 0 16px; color: #111827; background: #fff; }
+    h1 { font-size: 22px; } h2 { font-size: 16px; margin: 0 0 8px; }
+    section { border: 1px solid #e5e7eb; border-radius: 10px; padding: 14px 16px; margin: 14px 0; }
+    #drop { border: 2px dashed #9ca3af; border-radius: 10px; padding: 28px; text-align: center; color: #6b7280; }
+    #drop.over { background: #eff6ff; border-color: #1d4ed8; }
+    .note { font-size: 13px; color: #6b7280; }
+    #log { font-family: Consolas, monospace; font-size: 12px; white-space: pre-wrap; background: #f3f4f6; padding: 10px; border-radius: 8px; min-height: 40px; }
+    #received img { max-width: 100%; border: 1px solid #d1d5db; margin-top: 8px; }
+  </style>
+  <script>
+    // ?dev=1 -> load the content script directly (to test without installing the extension)
+    if (new URLSearchParams(location.search).has("dev")) {
+      for (const src of ["/vendor/tesseract.min.js", "/src/detector.js", "/src/engine.js", "/src/content.js"])
+        document.write('<script src="' + src + '"><\/script>');
+    }
+  </script>
+</head>
+<body>
+  <h1>Upload test page (fictional site)</h1>
+  <p class="note">Nothing here is sent anywhere. "Uploading" just shows what the page received.
+    Sample images with fake data are in <code>testpage/samples/</code>.</p>
+
+  <section>
+    <h2>1. Normal form (choose, then press Upload)</h2>
+    <form id="form"><input type="file" id="formFile" accept="image/*"> <button>Upload</button></form>
+  </section>
+
+  <section>
+    <h2>2. Uploads immediately when a file is chosen</h2>
+    <input type="file" id="autoFile" accept="image/*" multiple>
+  </section>
+
+  <section>
+    <h2>3. Drag and drop</h2>
+    <div id="drop">Drop an image here</div>
+  </section>
+
+  <section>
+    <h2>What the site received</h2>
+    <div id="log"></div>
+    <div id="received"></div>
+  </section>
+
+  <script>
+    const log = (msg) => { document.getElementById("log").textContent += msg + "\n"; };
+    async function receive(source, files) {
+      for (const f of files) {
+        const hash = [...new Uint8Array(await crypto.subtle.digest("SHA-256", await f.arrayBuffer()))]
+          .slice(0, 6).map((b) => b.toString(16).padStart(2, "0")).join("");
+        log(`[${source}] received ${f.name} (${f.type}, ${f.size} bytes, sha256 ${hash}…)`);
+        const img = document.createElement("img");
+        img.src = URL.createObjectURL(f);
+        img.alt = f.name;
+        const box = document.getElementById("received");
+        box.textContent = "";
+        box.append(img);
+      }
+    }
+    document.getElementById("form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const files = document.getElementById("formFile").files;
+      if (!files.length) return log("[form] no file selected");
+      receive("form", files);
+    });
+    document.getElementById("autoFile").addEventListener("change", (e) => receive("auto-upload", e.target.files));
+    const drop = document.getElementById("drop");
+    drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
+    drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+    drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); receive("drop", e.dataTransfer.files); });
+  </script>
+</body>
+</html>

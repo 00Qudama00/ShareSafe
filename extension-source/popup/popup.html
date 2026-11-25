@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ShareSafe</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, sans-serif; width: 260px; margin: 0; padding: 14px; color: #111827; }
+    h1 { font-size: 16px; margin: 0 0 4px; }
+    p { font-size: 12px; color: #4b5563; margin: 0 0 12px; }
+    label { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; }
+    .stats { margin-top: 12px; font-size: 13px; background: #f3f4f6; border-radius: 6px; padding: 8px 10px; }
+  </style>
+</head>
+<body>
+  <h1>ShareSafe</h1>
+  <p>Checks images before you upload them. Everything runs on this device.</p>
+  <label><input type="checkbox" id="enabled"> Protection on</label>
+  <div class="stats">Images scanned: <b id="scanned">0</b><br>Safe copies uploaded: <b id="redacted">0</b></div>
+  <script src="popup.js"></script>
+</body>
+</html>

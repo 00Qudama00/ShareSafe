@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "ShareSafe",
+  "version": "1.2.0",
+  "description": "Warns you before you upload a screenshot that shows a phone number, CNIC, IBAN, card number, OTP or email, and lets you redact it. Runs fully on your device.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "vendor/tesseract.min.js",
+      "src/detector.js",
+      "src/engine.js",
+      "src/background.firefox.js"
+    ]
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "ShareSafe"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/detector.js",
+        "src/content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; connect-src 'self' data:"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "sharesafe@student.project",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}
